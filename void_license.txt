@@ -1,0 +1,7 @@
+Silence Falls
+License Type: COPYRIGHT
+Author: Animatronic Game Studio
+Created UTC: 2026-12-29 05:03:22
+License ID: cfcf112c120362240cba9a32aba6144b
+
+Copyright (c) 2026 Animatronic Game Studio. All rights reserved.
